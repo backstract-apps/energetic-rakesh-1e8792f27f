@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: energetic-rakesh-1e8792f27f-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: energetic-rakesh-1e8792f27f
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
